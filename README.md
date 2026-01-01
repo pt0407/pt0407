@@ -1,1 +1,1 @@
-[![GitHub Streak](https://streak-stats.demolab.com/?user=pt0407)](https://git.io/streak-stats)
+[![GitHub Streak](https://readme-streaks.vercel.app?user=pt0407&border_radius=)](https://git.io/streak-stats)
